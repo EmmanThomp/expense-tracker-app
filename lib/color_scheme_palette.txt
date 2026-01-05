@@ -1,0 +1,49 @@
+Dark Green-Black (main color)
+
+Hex: #0E1A12
+
+RGBA: rgba(14, 26, 18, 1)
+
+Muted Gray-Green (highlight/shadow)
+
+Hex: #3B4A3A
+
+RGBA: rgba(59, 74, 58, 1)
+
+Bone / Muted Cream (wolf snout shading)
+
+Hex: #D1BFA3
+
+RGBA: rgba(209, 191, 163, 1)
+
+🔗 Barbed Wire
+
+Dark Olive Green (matches wolf)
+
+Hex: #0E1A12 (Same as "Dark Green-Black" above)
+
+RGBA: rgba(14, 26, 18, 1)
+
+🦷 Teeth
+
+Pale Cream / Off-White
+
+Hex: #E7D9B7
+
+RGBA: rgba(231, 217, 183, 1)
+
+🎯 Background
+
+Warm Beige / Tan
+
+Hex: #D6C39E
+
+RGBA: rgba(214, 195, 158, 1)
+
+🪓 Metal Rod in Mouth
+
+Brownish Bronze Accent
+
+Hex: #8A6B42
+
+RGBA: rgba(138, 107, 66, 1)
